@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>A letter for you</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700;800&family=Quicksand:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <span class="float-item rose">🌹</span>
+      <span class="float-item heart">💗</span>
+      <span class="float-item star">✦</span>
+      <span class="float-item envelope-mini">💌</span>
+      <span class="float-item spark">✨</span>
+    </div>
+
+    <main>
+      <section id="greeting" class="screen is-active" aria-labelledby="greeting-title">
+        <div class="hero-envelope" aria-hidden="true">
+          <div class="mini-mail">
+            <div class="mini-mail-back"></div>
+            <div class="mini-mail-front"></div>
+            <div class="mini-mail-flap"></div>
+            <div class="mini-mail-heart">❤</div>
+          </div>
+        </div>
+        <p class="eyebrow">A little surprise</p>
+        <h1 id="greeting-title" class="script-title wide">
+          <span data-love-name>Alfiya Sara</span>, someone has a question for you
+        </h1>
+        <p class="lede">Turn your sound on. Take your time. This was made only for you.</p>
+        <button type="button" class="btn btn-gold" id="open-greeting">Open it 💌</button>
+      </section>
+
+      <section id="letter-section" class="screen" hidden aria-labelledby="letter-heading">
+        <p class="eyebrow">From <span data-from-name>Binil</span></p>
+        <h2 id="letter-heading" class="script-title wide">
+          <span data-love-name>Alfiya Sara</span>, a letter for you
+        </h2>
+        <p class="lede">Tap the seal to open it.</p>
+
+        <button type="button" class="sealed-envelope" id="envelope" aria-label="Open the sealed letter">
+          <span class="env-back"></span>
+          <span class="env-letter-peek"></span>
+          <span class="env-front"></span>
+          <span class="env-flap"></span>
+          <span class="env-seal" id="seal">
+            <span class="env-seal-heart">❤</span>
+          </span>
+        </button>
+        <p class="hint">The seal is waiting for you</p>
+      </section>
+
+      <section id="proposal" class="screen" hidden aria-labelledby="proposal-heading">
+        <p class="eyebrow">One last question</p>
+        <h2 id="proposal-heading" class="script-title wide">
+          <span data-love-name>Alfiya Sara</span>, will you marry me?
+        </h2>
+
+        <div class="ring-stage" id="ring-stage">
+          <div class="ring-box" id="ring-box">
+            <div class="box-lid">
+              <div class="lid-jewel"></div>
+            </div>
+            <div class="box-base">
+              <div class="box-cushion"></div>
+              <div class="the-ring" id="the-ring" aria-hidden="true">
+                <div class="ring-band"></div>
+                <div class="ring-gem"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="lede" id="proposal-copy">A ring, a promise, and a lifetime with you.</p>
+
+        <div class="answer-row" id="answer-row">
+          <button type="button" class="btn btn-yes" id="yes-btn">Yes 💖</button>
+          <button type="button" class="btn btn-no" id="no-btn">No</button>
+        </div>
+      </section>
+
+      <section id="finale" class="screen" hidden aria-labelledby="finale-heading">
+        <div class="finale-burst" aria-hidden="true">
+          <div class="the-ring finale-ring">
+            <div class="ring-band"></div>
+            <div class="ring-gem"></div>
+          </div>
+        </div>
+        <p class="eyebrow">Forever, with you</p>
+        <h2 id="finale-heading" class="script-title wide">Yes, <span data-love-name>Alfiya Sara</span></h2>
+        <p class="finale-text" id="finale-text"></p>
+        <p class="from-line">Always, <span data-from-name>Binil</span></p>
+      </section>
+    </main>
+
+    <div class="letter-modal" id="letter-modal" hidden>
+      <div class="letter-backdrop" id="letter-backdrop"></div>
+      <article class="letter-paper" role="dialog" aria-modal="true" aria-labelledby="letter-quote-label">
+        <p class="letter-kicker" id="letter-quote-label">For <span data-love-name>Alfiya Sara</span></p>
+        <blockquote class="letter-quote" id="letter-quote"></blockquote>
+        <p class="letter-sign">With all my heart, <span data-from-name>Binil</span></p>
+        <button type="button" class="btn btn-rose" id="love-too-btn">i love you too</button>
+      </article>
+    </div>
+
+    <div class="heart-splash" id="heart-splash" aria-hidden="true"></div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
